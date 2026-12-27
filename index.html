@@ -526,7 +526,7 @@ function result(fresh){
   const sub=(r,i)=>r[2]?`<small>${r[0]==='الشكبة'?(r[2][i]?'×'+r[2][i]:''):r[2][i]+(r[3]?` (${r[3][i]} ستّات)`:'')}</small>`:'';
   $('resb').innerHTML=`<h2>${good?ic('cup','big'):''}${win===null?`حساب الجولة ${S.round}`:S.o.pass?`مبروك ${A[win]}!`:win?'راحت عليك!':'مبروك، ربحت!'}</h2>
   <table><thead><tr><th></th><th>${A[0]}</th><th>${A[1]}</th></tr></thead><tbody>${R.rows.map(r=>`<tr><td>${ic(r[0])}${r[0]}</td>${[0,1].map(i=>`<td class="${r[1][i]?'w':''}">${r[1][i]?'+'+r[1][i]:'0'}${sub(r,i)}</td>`).join('')}</tr>`).join('')}<tr><td>نقاط الجولة</td><td class="w">${R.pts[0]}</td><td class="w">${R.pts[1]}</td></tr></tbody><tfoot><tr><td>المجموع من ${S.o.target}</td><td>${S.total[0]}</td><td>${S.total[1]}</td></tr></tfoot></table>
-  ${R.note?`<p class="note">${esc(R.note)}</p>`:''}${tl.length?`<p class="note">${ic('cup')}لقب جديد: ${tl.join('، ')}</p>`:''}<div class="row"><button class="go" id="nx">${win===null?'الجولة الجاية':'لعبة ثانية'}</button><button class="quiet" id="hm">القائمة</button></div>`;
+  ${R.note?`<p class="note">${esc(R.note)}</p>`:''}${tl.length?`<p class="note">${ic('cup')}لقب جديد: ${tl.join('، ')}</p>`:''}<div class="row"><button class="go" id="nx">${win===null?'جرية جديدة':'لعبة ثانية'}</button><button class="quiet" id="hm">القائمة</button></div>`;
   $('res').open||$('res').showModal();
   if(fresh){if(good)confetti(90,$('res'));$('resb').querySelectorAll('tfoot td+td').forEach((e,i)=>tick(e,Math.max(0,S.total[i]-R.pts[i]),S.total[i]))}
   $('nx').onclick=()=>{$('res').close();if(S.over!==null)begin({...O,...S.o});else{gen++;newRound(S);keep();enter()}};
