@@ -61,10 +61,10 @@ label.tg small{display:block;font-size:14px;opacity:.85}
   <div id="pn" hidden></div>
   <div class="acts"><button class="go" id="resume" hidden>كمّل اللعبة</button><button class="go" id="start">ابدأ لعبة جديدة</button><button class="quiet" id="rulesA">كيف تلعبها؟</button><button class="quiet" id="stA">إحصائياتي وألقابي</button></div>
   <details><summary>قواعد الطاولة</summary>
-    <label class="tg"><input type="checkbox" id="o-din" data-o="din"><span>قاعدة الديناري<small>8 ديناري: عشرة ليك وتطيح جولة خصمك. 9: يرجع خصمك للصفر. 10: تربح طول.</small></span></label>
-    <label class="tg"><input type="checkbox" id="o-first" data-o="first"><span>البايتة<small>الشكبة من أول لعبة في الجولة تتحسب</small></span></label>
-    <label class="tg"><input type="checkbox" id="o-last" data-o="last"><span>العجيلية<small>الشكبة بآخر ورقة في الجولة تتحسب</small></span></label>
-    <label class="tg"><input type="checkbox" id="o-all67" data-o="all67"><span>كل الستّات والسبعات<small>اللي يلمّهم كلهم في جولة يربح طول</small></span></label>
+    <label class="tg"><input type="checkbox" id="o-din" data-o="din"><span>قاعدة الديناري<small>8 ديناري: عشرة ليك وتطيح جرية خصمك. 9: يرجع خصمك للصفر. 10: تربح طول.</small></span></label>
+    <label class="tg"><input type="checkbox" id="o-first" data-o="first"><span>البايتة<small>الشكبة من أول لعبة في الجرية تتحسب</small></span></label>
+    <label class="tg"><input type="checkbox" id="o-last" data-o="last"><span>العجيلية<small>الشكبة بآخر ورقة في الجرية تتحسب</small></span></label>
+    <label class="tg"><input type="checkbox" id="o-all67" data-o="all67"><span>كل الستّات والسبعات<small>اللي يلمّهم كلهم في جرية يربح طول</small></span></label>
     <label class="tg"><input type="checkbox" id="o-vib" data-o="vib"><span>اهتزاز الهاتف<small>هزّة عند الأكل والحية والشكبة</small></span></label>
   </details>
   <p id="stats" style="margin-top:14px;font-size:14px"></p>
@@ -146,13 +146,13 @@ dialog tfoot td{font:700 28px/1.2 "El Messiri",sans-serif;border:0}
   <p>أربعين ورقة. كل لاعب ياخذ 3، وأربعة مكشوفات على الطاولة. لما تكمل اليدين يتوزعوا 3 جدد لين تكرّط الكارطة.</p>
   <h3>الأوراق وقيمها</h3><div class="names" id="names"></div>
   <h3>الأكل</h3>
-  <ul><li>ورقتك تاكل ورقة بنفس قيمتها. لو موجودة، لازم تاكلها هي مش مجموع.</li><li>لو ما فيش، تاكل ورقات مجموعهن يساوي ورقتك: السبعة تاكل 3 و4.</li><li>لو الورقة تقدر تاكل، ما تقدرش ترميها على الفاضي.</li><li>اللي على الطاولة في آخر الجولة ياخذه آخر واحد كلا.</li></ul>
+  <ul><li>ورقتك تاكل ورقة بنفس قيمتها. لو موجودة، لازم تاكلها هي مش مجموع.</li><li>لو ما فيش، تاكل ورقات مجموعهن يساوي ورقتك: السبعة تاكل 3 و4.</li><li>لو الورقة تقدر تاكل، ما تقدرش ترميها على الفاضي.</li><li>اللي على الطاولة في آخر الجرية ياخذه آخر واحد كلا.</li></ul>
   <h3>الشكبة</h3>
   <p>تنظّف الطاولة كلها بورقة وحدة. في الحساب الليبي تجيب قيمة الورقة: شكبة بالسبعة 7، وبالري 10. وفي "وأختها" تنحسب بعدد الأوراق اللي في اللعبة. ما تتحسبش في أول لعبة ولا آخر لعبة إلا لو فعّلت البايتة والعجيلية.</p>
-  <h3>حساب الجولة، نقطة لكل وحدة</h3>
+  <h3>حساب الجرية، نقطة لكل وحدة</h3>
   <ul><li><span data-ic="الكارطة"></span>الكارطة: أكثر أوراق</li><li><span data-ic="الديناري"></span>الديناري: أكثر ديناري</li><li><span data-ic="الحية"></span>الحية: سبعة الديناري</li><li><span data-ic="البرميلة"></span>البرميلة: أكثر سبعات، ولو تعادلوا فأكثر ستّات</li><li>التعادل ما ياخذه حد</li></ul>
   <h3>قاعدة الديناري</h3>
-  <ul><li>8 ديناري: عشرة نقاط ليك، وخصمك ما ياخذ شي في لعبة 31. في لعبة 61 كل واحد يحتفظ بشكباته.</li><li>9 ديناري: الجولة ما تتحسبش وخصمك يرجع للصفر</li><li>10 ديناري: تربح اللعبة طول</li></ul>
+  <ul><li>8 ديناري: عشرة نقاط ليك، وخصمك ما ياخذ شي في لعبة 31. في لعبة 61 كل واحد يحتفظ بشكباته.</li><li>9 ديناري: الجرية ما تتحسبش وخصمك يرجع للصفر</li><li>10 ديناري: تربح اللعبة طول</li></ul>
   <p>القواعد تختلف من مدينة لمدينة، وتقدر تغيّر أغلبها قبل ما تبدا.</p>
   <div class="row"><button class="go" id="rx">فهمت</button></div>
 </div></dialog>
@@ -310,7 +310,7 @@ function finish(S){
   const D=Math.max(...d),w=d[0]>d[1]?0:1,l=1-w,who=S.o.pass?[0,1].map(i=>'لـ'+team(S.o,i)):['ليكم','لخصمكم'];
   if(S.o.din&&D===10){win=w;note='10 ديناري '+who[w]+'! اللعبة انتهت طول.'}
   else if(S.o.all67&&(s7[0]+s6[0]===8||s7[1]+s6[1]===8)){win=s7[0]===4?0:1;note='كل الستّات والسبعات '+who[win]+'! اللعبة انتهت طول.'}
-  else if(S.o.din&&D===9){pts=[0,0];S.total[l]=0;note='9 ديناري '+who[w]+': الجولة ما تتحسبش و'+(S.o.pass?'نقاط '+team(S.o,l)+' ترجع':l?'خصمكم يرجع':'ترجعوا')+' للصفر.'}
+  else if(S.o.din&&D===9){pts=[0,0];S.total[l]=0;note='9 ديناري '+who[w]+': الجرية ما تتحسبش و'+(S.o.pass?'نقاط '+team(S.o,l)+' ترجع':l?'خصمكم يرجع':'ترجعوا')+' للصفر.'}
   else if(S.o.din&&D===8){pts=[0,0];pts[w]=10;if(S.o.target>31){pts[w]+=S.shk[w];pts[l]=S.shk[l]}note='8 ديناري '+who[w]+': عشرة نقاط'+(S.o.target>31?' وتبقى الشكبات بس.':' وتطيح نقاط الطرف الثاني.')}
   S.total=S.total.map((x,i)=>x+pts[i]);
   if(win===null&&Math.max(...S.total)>=S.o.target&&S.total[0]!==S.total[1])win=S.total[0]>S.total[1]?0:1;
@@ -407,7 +407,7 @@ const buzz=(...p)=>{if(O.vib)try{navigator.vibrate?.(p)}catch{}};
 /* lifetime numbers, for games against the computer only */
 const ST={w:0,l:0,run:0,best:0,shk:0,haya:0,barm:0,din:0,hard:0,got:[],...(store.get('st')||(o=>o&&{w:o[0],l:o[1]})(store.get('stats')))};
 const stat=(k,n=1)=>{if(!S.o.pass){ST[k]+=n;store.set('st',ST)}};
-const TTL=[['أول شكبة','دير شكبة وحدة','shk',1,'الشكبة'],['مكنسة الطاولة','دير 50 شكبة','shk',50,'الشكبة'],['ملك الحية','خوذ الحية 25 مرة','haya',25,'الحية'],['سيد البرميلة','اربح البرميلة 20 مرة','barm',20,'البرميلة'],['ضربة الديناري','اجمع 8 ديناري أو أكثر في جولة','din',1,'الديناري'],['ما ينغلبش','اربح 5 لعبات ورا بعض','best',5,'cup'],['قاهر الشيباني','اربح 10 لعبات في المستوى الصعب','hard',10,'cup'],['شيخ الشكبة','اربح 100 لعبة','w',100,'الكارطة']];
+const TTL=[['أول شكبة','دير شكبة وحدة','shk',1,'الشكبة'],['مكنسة الطاولة','دير 50 شكبة','shk',50,'الشكبة'],['ملك الحية','خوذ الحية 25 مرة','haya',25,'الحية'],['سيد البرميلة','اربح البرميلة 20 مرة','barm',20,'البرميلة'],['ضربة الديناري','اجمع 8 ديناري أو أكثر في جرية','din',1,'الديناري'],['ما ينغلبش','اربح 5 لعبات ورا بعض','best',5,'cup'],['قاهر الشيباني','اربح 10 لعبات في المستوى الصعب','hard',10,'cup'],['شيخ الشكبة','اربح 100 لعبة','w',100,'الكارطة']];
 function newTitles(){const n=TTL.filter(t=>ST[t[2]]>=t[3]&&!ST.got.includes(t[0])).map(t=>t[0]);if(n.length){ST.got.push(...n);store.set('st',ST)}return n}
 function showStats(){
   const g=ST.w+ST.l;
@@ -446,7 +446,7 @@ function render(anim=true){
   const mine=S.turn===me&&human(me)&&!cover&&!busy&&S.phase==='play',n=S.o.n,N=NAME();
   if(sel!==null&&!S.hands[me].includes(sel))sel=null;
   const ops=sel===null?[]:takes(sel,S.table);if(pick>=ops.length)pick=0;const cur=ops[pick]||[];
-  const a0=me%2,b0=1-a0,ps=S.o.pass,L=i=>`<span class="nm">${ps?esc(team(S.o,i)):i===a0?(n===2?'أنت':'نحنا'):n===2?'هو':'هما'}</span>`,xt=i=>S.shk[i]?`<small aria-label="زائد ${S.shk[i]} شكبة في هذه الجولة">+${S.shk[i]}${ICO['الشكبة']?ic('الشكبة'):''}</small>`:'';
+  const a0=me%2,b0=1-a0,ps=S.o.pass,L=i=>`<span class="nm">${ps?esc(team(S.o,i)):i===a0?(n===2?'أنت':'نحنا'):n===2?'هو':'هما'}</span>`,xt=i=>S.shk[i]?`<small aria-label="زائد ${S.shk[i]} شكبة في هذه الجرية">+${S.shk[i]}${ICO['الشكبة']?ic('الشكبة'):''}</small>`:'';
   $('score').innerHTML=`<div>${L(a0)}<span class="pt"><b>${S.total[a0]}</b>${xt(a0)}</span></div><em>من ${S.o.target}</em><div>${L(b0)}<span class="pt">${xt(b0)}<b>${S.total[b0]}</b></span></div>`;
   $('game').classList.toggle('mine',mine);
   $('seats').className=n===4?'four':'';
@@ -524,8 +524,8 @@ function result(fresh){
     else if(win===1){stat('l');stat('run',-ST.run)}
     if(!S.o.pass){tl=newTitles();win===1?voice(11,1):win===0?voice(12,1):S.o.din&&R.rows[1][2][1]>7?voice(10,1):R.rows[3][1][1]&&voice(5,1)}}
   const sub=(r,i)=>r[2]?`<small>${r[0]==='الشكبة'?(r[2][i]?'×'+r[2][i]:''):r[2][i]+(r[3]?` (${r[3][i]} ستّات)`:'')}</small>`:'';
-  $('resb').innerHTML=`<h2>${good?ic('cup','big'):''}${win===null?`حساب الجولة ${S.round}`:S.o.pass?`مبروك ${A[win]}!`:win?'راحت عليك!':'مبروك، ربحت!'}</h2>
-  <table><thead><tr><th></th><th>${A[0]}</th><th>${A[1]}</th></tr></thead><tbody>${R.rows.map(r=>`<tr><td>${ic(r[0])}${r[0]}</td>${[0,1].map(i=>`<td class="${r[1][i]?'w':''}">${r[1][i]?'+'+r[1][i]:'0'}${sub(r,i)}</td>`).join('')}</tr>`).join('')}<tr><td>نقاط الجولة</td><td class="w">${R.pts[0]}</td><td class="w">${R.pts[1]}</td></tr></tbody><tfoot><tr><td>المجموع من ${S.o.target}</td><td>${S.total[0]}</td><td>${S.total[1]}</td></tr></tfoot></table>
+  $('resb').innerHTML=`<h2>${good?ic('cup','big'):''}${win===null?`حساب الجرية ${S.round}`:S.o.pass?`مبروك ${A[win]}!`:win?'راحت عليك!':'مبروك، ربحت!'}</h2>
+  <table><thead><tr><th></th><th>${A[0]}</th><th>${A[1]}</th></tr></thead><tbody>${R.rows.map(r=>`<tr><td>${ic(r[0])}${r[0]}</td>${[0,1].map(i=>`<td class="${r[1][i]?'w':''}">${r[1][i]?'+'+r[1][i]:'0'}${sub(r,i)}</td>`).join('')}</tr>`).join('')}<tr><td>نقاط الجرية</td><td class="w">${R.pts[0]}</td><td class="w">${R.pts[1]}</td></tr></tbody><tfoot><tr><td>المجموع من ${S.o.target}</td><td>${S.total[0]}</td><td>${S.total[1]}</td></tr></tfoot></table>
   ${R.note?`<p class="note">${esc(R.note)}</p>`:''}${tl.length?`<p class="note">${ic('cup')}لقب جديد: ${tl.join('، ')}</p>`:''}<div class="row"><button class="go" id="nx">${win===null?'جرية جديدة':'لعبة ثانية'}</button><button class="quiet" id="hm">القائمة</button></div>`;
   $('res').open||$('res').showModal();
   if(fresh){if(good)confetti(90,$('res'));$('resb').querySelectorAll('tfoot td+td').forEach((e,i)=>tick(e,Math.max(0,S.total[i]-R.pts[i]),S.total[i]))}
